@@ -1,0 +1,28 @@
+# Byte-compiled
+__pycache__/
+
+# Distribution / packaging
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# IDEs
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Temporary uploads
+uploads/
+
+# Local Flask instance (if used)
+instance/

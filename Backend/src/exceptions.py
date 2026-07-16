@@ -1,0 +1,3 @@
+
+class LLMServiceError(Exception):
+    pass
